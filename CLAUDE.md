@@ -17,8 +17,12 @@
   language and a solution in `tests/test_levels.js`.
 - **Art:** the Petixel packs are bought and must never be committed (`art-src/` is ignored). Only
   `assets/` and the generated `src/atlas.js` are in git, made by `python3 tools/build_assets.py`.
-- Every update: bump `version` in `edugame.json` and `BNM.VERSION` in `src/main.js`, add a CHANGELOG
-  entry, run `node tests/test_levels.js`, `edugame check .` and `python3 tests/browser_test.py`.
+- **The version changes only in the first pull request after a release is published** (check the latest
+  release first), never again before the next release: a significant update bumps the minor number, a smaller one
+  only the patch. Change `version` in `edugame.json` and `BNM.VERSION` in `src/main.js` together; later pull
+  requests add to that version's CHANGELOG section.
+- Every update: add a CHANGELOG entry, run `node tests/test_levels.js`, `edugame check .` and
+  `python3 tests/browser_test.py`.
   GitHub runs those plus the real-Kolibri test; the owner publishes releases (tag `vX.Y.Z`).
 - Krio words are in `src/words.js`; spellings should be checked with Krio speakers.
 - Writing style for anything players see: plain words, sentence case, active voice.

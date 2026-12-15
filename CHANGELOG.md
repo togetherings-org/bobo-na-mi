@@ -24,6 +24,7 @@
   Coaches can still hide the level editor on the games page.
 - Workflows from the kit's starter: Build (checks, zips, the real-Kolibri test, a browser test,
   "Checks passed") and GitHub Pages. Zips are attached to releases instead of committed.
+- Checks on Edugame Kit 0.6.5: the kit's own Build, Browser, Real Kolibri, and Games page workflows at a release (was the kit's main branch), with Dependabot to move it on.
 
 ## 0.1.0
 

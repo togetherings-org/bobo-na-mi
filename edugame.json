@@ -27,7 +27,7 @@
     }
   ],
   "exclude": [
-    "README.md",
+    "README.md", "ACCESSIBILITY.md",
     "CHANGELOG.md",
     "CLAUDE.md",
     "tests/*",
@@ -36,5 +36,6 @@
     "dist/*",
     "_site/*",
     "kolibri-screenshots/*"
-  ]
+  ],
+  "catalogue": {"category": "game", "kolibri": {"categories": ["logic_and_critical_thinking", "language_learning"], "activities": ["explore"]}, "themes": ["sierra-leone"], "players": "solo", "try_next": ["sparkle"]}
 }

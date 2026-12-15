@@ -25,6 +25,7 @@
 - Workflows from the kit's starter: Build (checks, zips, the real-Kolibri test, a browser test,
   "Checks passed") and GitHub Pages. Zips are attached to releases instead of committed.
 - Checks on Edugame Kit 0.6.5: the kit's own Build, Browser, Real Kolibri, and Games page workflows at a release (was the kit's main branch), with Dependabot to move it on.
+- Edugame Kit 0.6.6 (its games page check now opens the game a second time for real). ACCESSIBILITY.md says what Bobo na Mi does so that everyone can play it, and its known gaps. For the website: a `catalogue` section in edugame.json (a game) and a `subtitle` word.
 
 ## 0.1.0
 

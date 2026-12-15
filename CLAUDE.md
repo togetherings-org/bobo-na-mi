@@ -26,4 +26,7 @@
   GitHub runs those plus the real-Kolibri test; the owner publishes releases (tag `vX.Y.Z`).
 - Krio words are in `src/words.js`; spellings should be checked with Krio speakers.
 - Writing style for anything players see: plain words, sentence case, active voice.
+- **ACCESSIBILITY.md** says what the game does for the keyboard, screen readers, colour, text size, motion, and
+  touch, and its known gaps. Keep it true: when a change adds or breaks one of these, update it in the same
+  pull request.
 - Changes reach `main` through pull requests only (see the project's working-with-github notes).

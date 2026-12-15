@@ -19,6 +19,11 @@ a Kiwix file. Plain HTML5 and JavaScript: no libraries, no build step for the co
 - **To try a change:** every push builds the zips; open the **Actions** tab, the latest **Build**
   run, and download **game-zips**.
 
+## Accessibility
+
+[ACCESSIBILITY.md](ACCESSIBILITY.md) says what it does so that everyone can play it (the keyboard, screen
+readers, colour, text size, motion, and touch), and what it doesn't do yet.
+
 ## What's saved
 
 The kit's helper saves where the game runs (the learner's Kolibri or Moodle account, Kolibri

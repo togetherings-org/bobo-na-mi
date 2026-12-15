@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install "edugame-kit @ git+https://github.com/togetherings/edugame-kit@${KIT_VERSION}"
+      - run: pip install "edugame-kit @ git+https://github.com/togetherings-org/edugame-kit@${KIT_VERSION}"
       - name: Build the site
         env:
           GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}

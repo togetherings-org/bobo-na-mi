@@ -31,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install "edugame-kit @ git+https://github.com/togetherings/edugame-kit@${KIT_VERSION}"
+      - run: pip install "edugame-kit @ git+https://github.com/togetherings-org/edugame-kit@${KIT_VERSION}"
       - name: The game's own tests (every level solvable, level codes, words in every language)
         run: node tests/test_levels.js
       - name: Check the game (missing words, mistakes in edugame.json)
@@ -66,7 +66,7 @@ jobs:
           python-version: "3.11"
       - name: Install Kolibri, the kit and a browser
         run: |
-          pip install kolibri playwright "edugame-kit @ git+https://github.com/togetherings/edugame-kit@${KIT_VERSION}"
+          pip install kolibri playwright "edugame-kit @ git+https://github.com/togetherings-org/edugame-kit@${KIT_VERSION}"
           python -m playwright install --with-deps chromium
           echo "::notice title=Kolibri version::$(python -c 'import kolibri; print(kolibri.__version__)')"
       - name: Play the game in Kolibri
@@ -90,7 +90,7 @@ jobs:
           python-version: "3.11"
       - name: Install the kit and a browser
         run: |
-          pip install playwright "edugame-kit @ git+https://github.com/togetherings/edugame-kit@${KIT_VERSION}"
+          pip install playwright "edugame-kit @ git+https://github.com/togetherings-org/edugame-kit@${KIT_VERSION}"
           python -m playwright install --with-deps chromium
       - name: Play the game in the kit's test page
         run: python tests/browser_test.py --screenshots browser-screenshots

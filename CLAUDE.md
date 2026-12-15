@@ -1,6 +1,6 @@
 # Notes for working on this repository
 
-- Bobo na Mi is a **Saved Game** made with EduGame Kit (github.com/togetherings/edugame-kit). Read the
+- Bobo na Mi is a **Saved Game** made with EduGame Kit (github.com/togetherings-org/edugame-kit). Read the
   kit's docs/MAKING_GAMES.md and docs/HELPER.md before changing saving (`src/save.js`) or start-up
   (`src/main.js`).
 - The game folder is the repository's top folder; `exclude` in `edugame.json` keeps docs, tests,

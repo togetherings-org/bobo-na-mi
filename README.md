@@ -3,9 +3,9 @@
 A puzzle game in Sierra Leonean Krio, inspired by *Baba Is You*. Push word tiles to make sentences
 like **BOBO NA MI** ("boy is you") and change the rules of each level, then reach the flag.
 
-**Play it in your browser:** https://togetherings.github.io/bobo-na-mi/
+**Play it in your browser:** https://faya.togetherings.org/bobo-na-mi/
 
-Made with [EduGame Kit](https://github.com/togetherings/edugame-kit) as a **Saved Game**: each
+Made with [EduGame Kit](https://github.com/togetherings-org/edugame-kit) as a **Saved Game**: each
 learner's progress is kept, with no scores. One zip works in Kolibri (through Kolibri Studio),
 Moodle and other SCORM 1.2 learning systems, and RACHEL; the kit also makes a Sugarizer activity and
 a Kiwix file. Plain HTML5 and JavaScript: no libraries, no build step for the code.
@@ -13,7 +13,7 @@ a Kiwix file. Plain HTML5 and JavaScript: no libraries, no build step for the co
 ## Get the game
 
 - **For schools:** download the zip from the latest
-  [release](https://github.com/togetherings/bobo-na-mi/releases). In Kolibri Studio, add it to a
+  [release](https://github.com/togetherings-org/bobo-na-mi/releases). In Kolibri Studio, add it to a
   channel as an HTML5 app. In Moodle, add it as a SCORM package. For RACHEL, unzip it into the
   modules folder.
 - **To try a change:** every push builds the zips; open the **Actions** tab, the latest **Build**
@@ -81,7 +81,7 @@ tools/build_assets.py   art-src/ -> assets/ and src/atlas.js (Python 3 + Pillow)
 ## Making changes
 
 ```bash
-pip install git+https://github.com/togetherings/edugame-kit.git
+pip install git+https://github.com/togetherings-org/edugame-kit.git
 edugame preview .                   # play it in the kit's test page
 node tests/test_levels.js           # level tests
 python3 tests/browser_test.py       # browser test (needs Playwright)

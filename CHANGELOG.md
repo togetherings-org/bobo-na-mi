@@ -2,6 +2,7 @@
 
 ## 0.2.0
 
+- **The icon:** its dark square has a lighter edge, so it shows on dark pages, and the MI tile's letters are drawn as shapes, so they look the same on every device (Edugame Kit's docs/ICONS.md).
 - **EduGame Kit.** Bobo na Mi is now a Saved Game made with the kit. One zip works in Kolibri
   (through Kolibri Studio), Moodle and other SCORM 1.2 learning systems, and RACHEL. Each learner's
   progress is kept in their account (or the browser), with no scores. When every main level is

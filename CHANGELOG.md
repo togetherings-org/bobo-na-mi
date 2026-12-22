@@ -1,4 +1,5 @@
 # Changelog
+- README: "Get the game" says **Download it** (was "For schools"): anyone can play. (#16)
 
 ## 0.2.0
 

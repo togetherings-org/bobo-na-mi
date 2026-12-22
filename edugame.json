@@ -17,6 +17,22 @@
     "theme": "dark",
     "header": false
   },
+  "pages": {
+    "front": {
+      "buttons": ["how_to_play", "about", "options"],
+      "options": ["appearance", "text_size"],
+      "keys": [{"keys": [
+        {"keys": ["ArrowUp", "w"], "does": "action.up"},
+        {"keys": ["ArrowDown", "s"], "does": "action.down"},
+        {"keys": ["ArrowLeft", "a"], "does": "action.left"},
+        {"keys": ["ArrowRight", "d"], "does": "action.right"},
+        {"keys": [" ", "."], "does": "action.wait"},
+        {"keys": ["z", "Backspace"], "does": "action.undo"},
+        {"keys": ["r"], "does": "action.restart"},
+        {"keys": ["Escape", "p"], "does": "action.menu"}
+      ]}]
+    }
+  },
   "settings": [
     {
       "key": "editor",

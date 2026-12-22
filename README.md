@@ -12,7 +12,7 @@ a Kiwix file. Plain HTML5 and JavaScript: no libraries, no build step for the co
 
 ## Get the game
 
-- **For schools:** download the zip from the latest
+- **Download it:** get the zip from the latest
   [release](https://github.com/togetherings-org/bobo-na-mi/releases). In Kolibri Studio, add it to a
   channel as an HTML5 app. In Moodle, add it as a SCORM package. For RACHEL, unzip it into the
   modules folder.

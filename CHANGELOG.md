@@ -1,4 +1,5 @@
 # Changelog
+- **LICENSE** now says that the MIT licence covers the code but not the art, as the README already did.
 - README: "Get the game" says **Download it** (was "For schools"): anyone can play. (#16)
 
 ## 0.2.0

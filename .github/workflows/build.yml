@@ -31,7 +31,7 @@ permissions:
 jobs:
   kit:
     name: Kit
-    uses: togetherings-org/edugame-kit/.github/workflows/game.yml@v0.7.0
+    uses: togetherings-org/edugame-kit/.github/workflows/game.yml@v0.8.0
     with:
       tests: node tests/test_levels.js     # every level solvable, level codes, words in every language
       browser-tests: python tests/browser_test.py --screenshots screenshots   # the kit's test page: a level, coming back, the editor and level codes

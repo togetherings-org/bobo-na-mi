@@ -3,7 +3,7 @@
 A puzzle game in Sierra Leonean Krio, inspired by *Baba Is You*. Push word tiles to make sentences
 like **BOBO NA MI** ("boy is you") and change the rules of each level, then reach the flag.
 
-**Play it in your browser:** https://faya.togetherings.org/bobo-na-mi/
+**Play it in your browser:** https://faya.games/bobo-na-mi/
 
 Made with [EduGame Kit](https://github.com/togetherings-org/edugame-kit) as a **Saved Game**: each
 learner's progress is kept, with no scores. One zip works in Kolibri (through Kolibri Studio),

@@ -1,11 +1,13 @@
-# Bobo na Mi
+# <img src="icon.svg" alt="" width="32" height="32"> Bobo na Mi
 
-A puzzle game in Sierra Leonean Krio, inspired by *Baba Is You*. Push word tiles to make sentences
+Push Krio words to change the rules, then reach the flag. A puzzle game inspired by Baba Is You.
+
+**[Play it](https://faya.games/bobo-na-mi/)** · [Download Bobo na Mi](https://github.com/togetherings-org/bobo-na-mi/releases) · [What's next](https://faya.games/plans/#bobo-na-mi)
+
+The words are in Sierra Leonean Krio. Push word tiles to make sentences
 like **BOBO NA MI** ("boy is you") and change the rules of each level, then reach the flag.
 
-**Play it in your browser:** https://faya.togetherings.org/bobo-na-mi/
-
-Made with [EduGame Kit](https://github.com/togetherings-org/edugame-kit) as a **Saved Game**: each
+Made with [Edugame Kit](https://github.com/togetherings-org/edugame-kit) as a **Saved Game**: each
 learner's progress is kept, with no scores. One zip works in Kolibri (through Kolibri Studio),
 Moodle and other SCORM 1.2 learning systems, and RACHEL; the kit also makes a Sugarizer activity and
 a Kiwix file. Plain HTML5 and JavaScript: no libraries, no build step for the code.
@@ -26,9 +28,9 @@ readers, colour, text size, motion, and touch), and what it doesn't do yet.
 
 ## What's saved
 
-The kit's helper saves where the game runs (the learner's Kolibri or Moodle account, Kolibri
-Games, Sugarizer's Journal, or the browser). The save holds only what the learner has done, in a few
-hundred characters (the limit everywhere but Kolibri Games is 3,900):
+The kit's helper saves where the game runs (the learner's Kolibri or Moodle account, Edugame
+Hub, Sugarizer's Journal, or the browser). The save holds only what the learner has done, in a few
+hundred characters (the limit everywhere but Edugame Hub is 3,900):
 
 - the fewest moves for each main level they've solved (shown with a ✓);
 - the keys they changed;
@@ -52,7 +54,7 @@ shows.
 and showing what the rules mean under the grid.
 
 **Level editor:** paint things and words, test, save in Your levels, and share a level as a code
-(Export and Import). Coaches can hide the editor on the Kolibri Games games page (the `editor`
+(Export and Import). Coaches can hide the editor on the Edugame Hub games page (the `editor`
 setting).
 
 ## Repository
@@ -120,3 +122,7 @@ image-generation AI**, and they can't be shared as packs.
 ## Licence
 
 The code is MIT (see `LICENSE`). The art is not: see "Art" above.
+
+---
+
+A resource in [Faya Games](https://faya.games/), a project by [Togetherings](https://github.com/togetherings-org).

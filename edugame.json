@@ -51,7 +51,8 @@
     "art-src/*",
     "dist/*",
     "_site/*",
-    "kolibri-screenshots/*"
+    "kolibri-screenshots/*",
+    "games-page-screenshots/*"
   ],
-  "catalogue": {"category": "game", "kolibri": {"categories": ["logic_and_critical_thinking", "language_learning"], "activities": ["explore"]}, "themes": ["sierra-leone"], "players": "solo", "try_next": ["sparkle"]}
+  "catalogue": {"category": "game", "kolibri": {"categories": ["logic_and_critical_thinking", "language_learning"], "activities": ["explore"]}, "themes": ["sierra-leone"], "players": "solo"}
 }

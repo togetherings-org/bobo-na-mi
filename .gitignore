@@ -10,3 +10,5 @@ kolibri-screenshots/
 __pycache__/
 *.pyc
 .DS_Store
+screenshots/
+games-page-screenshots/

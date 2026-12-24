@@ -1,7 +1,7 @@
 /* save.js — The learner's save, and words in their language.
  *
  * EduGame Kit's helper (edugame.js, added by the build) saves where the game runs:
- * the learner's Kolibri or Moodle account (SCORM), the Kolibri Games games page,
+ * the learner's Kolibri or Moodle account (SCORM), the Edugame Hub games page,
  * Sugarizer's Journal, or the browser. On every platform but the games page a save
  * must stay under 3,900 characters, so it holds only what the learner has done:
  *

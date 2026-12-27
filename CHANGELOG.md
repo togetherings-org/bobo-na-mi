@@ -7,6 +7,7 @@
 - **Edugame Kit 0.7.0, and the website's front page:** the front page has the kit's header with the icon, How to
   play (the keys), About and Options. Options there has appearance and text size, and the choice carries into the
   game. The game itself still fills the whole screen.
+- **The website lists Bobo na Mi as a puzzle** (`"puzzles"` in the manifest's catalogue themes).
 - ACCESSIBILITY.md now says what the title menu's Options holds (appearance, text size, language), which it said
   wasn't shown.
 - **The icon:** its dark square has a lighter edge, so it shows on dark pages, and the MI tile's letters are drawn as shapes, so they look the same on every device (Edugame Kit's docs/ICONS.md).
